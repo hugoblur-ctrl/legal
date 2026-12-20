@@ -49,16 +49,16 @@
   <!-- ENGLISH -->
   <div id="en">
     <p class="badge">✅ No Account · No Tracking</p>
-    <p><strong>Effective Date:</strong> July 18, 2026<br>
+    <p><strong>Effective Date:</strong> December 20, 2026<br>
     <strong>App:</strong> Lookup — 오늘의 별자리 (Tonight's Sky)<br>
     <strong>Developer:</strong> Cabotine</p>
 
     <h2>1. Overview</h2>
-    <p>Lookup shows you tonight's sky for your location using an offline astronomy engine
-    built into the app. It is designed with privacy as a foundation: there is no account,
-    no server that identifies you, and no tracking. The permissions it uses — location,
-    camera, and motion — are used <strong>on your device</strong> to compute and display the
-    sky, and are not collected by the developer.</p>
+    <p>Lookup shows you tonight's sky for your location using an astronomy engine built into
+    the app. There is no account, and the developer does not run a server that receives your
+    data. The sky is calculated <strong>on your device</strong>. On iPhone, the app also sends
+    coordinates to a weather service to get cloud cover, and to Apple to look up place names.
+    Section 3 explains both.</p>
 
     <h2>2. Information We Do NOT Collect</h2>
     <ul>
@@ -70,13 +70,27 @@
 
     <h2>3. Location</h2>
     <p>With your permission, Lookup uses your device location <strong>while you are using the
-    app</strong> to calculate which stars, planets, and constellations are above you and where
-    they appear. This calculation runs <strong>on your device</strong>; your location is
-    <strong>not uploaded</strong> to the developer or shared with any third party.</p>
+    app</strong> to calculate which stars, planets, and constellations are above you. This
+    calculation runs on your device. The observing location you use is saved on your device.
+    The developer does not receive it.</p>
+    <p><strong>iPhone:</strong> the app sends the following to outside services.</p>
+    <ul>
+      <li><strong>Cloud cover (Open-Meteo):</strong> the latitude and longitude of the observing
+      location in use, whether it came from your device or you chose it. The request does not
+      include a name, account, or advertising identifier. As with any internet request, the
+      service also sees your IP address. Open-Meteo states that its server logs may contain
+      coordinates and are deleted after 90 days
+      (<a href="https://open-meteo.com/en/terms">Open-Meteo Terms &amp; Privacy</a>).</li>
+      <li><strong>Place names (Apple):</strong> your coordinates when you use your current
+      location, and the text you type when you search for a place.</li>
+    </ul>
+    <p><strong>Android:</strong> the app does not request cloud data or place names, and does not
+    send your location to an outside service. From version 1.3.3 it uses approximate location
+    only.</p>
     <div class="card">
-      <p>Location permission is optional. If you decline it, you can still explore the sky by
-      choosing a location manually. You can change or revoke the permission at any time in
-      your device's Settings.</p>
+      <p>Location permission is optional. If you decline it, you can choose a location manually.
+      On iPhone, the coordinates of the location you choose are still sent for cloud cover. You
+      can change or revoke the permission at any time in your device's Settings.</p>
     </div>
 
     <h2>4. Camera &amp; Motion (AR Sky View)</h2>
@@ -91,27 +105,31 @@
       time in your device's Settings.</p>
     </div>
 
-    <h2>5. No Personal Data Fetched</h2>
-    <p>The app's astronomy calculations run offline on your device. Lookup does not fetch or
-    send any personal data, and does not run a backend that receives information about you.</p>
+    <h2>5. Notifications &amp; Feedback</h2>
+    <p>If you turn on observing reminders, they are scheduled on your device. The developer does
+    not send them from a server. You can turn them off in the app or in your device's
+    Settings.</p>
+    <p>The Android app has a feedback link that opens a Google Form in your browser. We receive
+    only what you choose to submit there.</p>
 
     <h2>6. Tracking &amp; Advertising</h2>
     <p>Lookup does <strong>not</strong> track you and contains <strong>no</strong> third-party
     analytics or advertising SDKs.</p>
 
-    <h2>7. Purchases (Subscription)</h2>
-    <p>The optional subscription is processed by Apple through the App Store (StoreKit).
-    Apple handles all payment details; the developer does not collect or store your card or
-    payment information.</p>
+    <h2>7. Purchases (Lookup+)</h2>
+    <p>Lookup+ purchases are processed by the store you downloaded the app from: Apple (App Store)
+    or Google (Google Play). The store handles your payment details. The developer does not
+    receive or store your card information.</p>
 
     <h2>8. Children's Privacy</h2>
     <p>The app is suitable for ages 4 and up and does not knowingly collect any information
     from children.</p>
 
     <h2>9. Data Retention &amp; Deletion</h2>
-    <p>Because the app does not collect your data on any server, there is nothing for the
-    developer to retain or delete. Any preferences stored on your device are removed when you
-    delete the app.</p>
+    <p>Your settings, saved locations, and observation log are stored on your device and are
+    removed when you delete the app. If you use your device's backup feature, a copy may be
+    included in that backup. The developer does not hold a copy. Information sent to Open-Meteo
+    or Apple is handled under their own policies.</p>
 
     <h2>10. Changes to This Policy</h2>
     <p>If this policy changes, the updated version will be posted at this URL and the
@@ -128,15 +146,15 @@
   <!-- KOREAN -->
   <div id="ko">
     <p class="badge">✅ 계정 없음 · 추적 없음</p>
-    <p><strong>시행일:</strong> 2026년 7월 18일<br>
+    <p><strong>시행일:</strong> 2026년 12월 20일<br>
     <strong>앱:</strong> Lookup · 오늘의 별자리<br>
     <strong>개발자:</strong> 카보틴</p>
 
     <h2>1. 개요</h2>
-    <p>Lookup은 앱에 내장된 오프라인 천문 엔진을 사용해 이용자 위치의 오늘 밤 하늘을
-    보여줍니다. Lookup은 개인정보 보호를 기본 원칙으로 설계되었습니다. 계정도, 이용자를
-    식별하는 서버도, 추적도 없습니다. 사용하는 권한(위치·카메라·모션)은 하늘을 계산하고
-    표시하기 위해 <strong>이용자 기기에서</strong> 사용되며, 운영자가 수집하지 않습니다.</p>
+    <p>Lookup은 앱에 내장된 천문 엔진으로 이용자 위치의 오늘 밤 하늘을 보여줍니다. 계정이 없고,
+    운영자는 이용자 데이터를 받는 서버를 운영하지 않습니다. 하늘 계산은 <strong>이용자
+    기기에서</strong> 이루어집니다. 다만 아이폰에서는 구름 정보를 받기 위해 날씨 서비스로,
+    지명을 찾기 위해 Apple로 좌표를 보냅니다. 자세한 내용은 제3조에 있습니다.</p>
 
     <h2>2. 수집하지 않는 정보</h2>
     <ul>
@@ -147,13 +165,25 @@
     </ul>
 
     <h2>3. 위치정보</h2>
-    <p>Lookup은 이용자가 허용한 경우 <strong>앱을 사용하는 동안</strong>에만 기기 위치를 사용하여,
-    이용자 머리 위에 어떤 별·행성·별자리가 있고 어디에 보이는지 계산합니다. 이 계산은
-    <strong>이용자 기기에서</strong> 이루어지며, 위치는 운영자로 <strong>전송되지 않고</strong>
-    제3자와 공유되지 않습니다.</p>
+    <p>Lookup은 이용자가 허용한 경우 <strong>앱을 사용하는 동안</strong>에만 기기 위치를 사용하여
+    머리 위에 어떤 별·행성·별자리가 있는지 계산합니다. 이 계산은 이용자 기기에서 이루어지고,
+    사용 중인 관측지는 기기에 저장됩니다. 운영자는 위치를 받지 않습니다.</p>
+    <p><strong>아이폰:</strong> 다음 정보를 외부 서비스로 보냅니다.</p>
+    <ul>
+      <li><strong>구름 정보(Open-Meteo):</strong> 사용 중인 관측지의 위도와 경도. 기기에서 받은
+      위치와 직접 고른 위치가 모두 해당합니다. 이름·계정·광고 식별자는 함께 보내지 않습니다.
+      인터넷 요청의 특성상 IP 주소는 해당 서비스에 전달됩니다. Open-Meteo는 서버 기록에 좌표가
+      포함될 수 있으며 90일 뒤 삭제한다고 안내합니다
+      (<a href="https://open-meteo.com/en/terms">Open-Meteo 약관·개인정보 안내</a>).</li>
+      <li><strong>지명 찾기(Apple):</strong> 현재 위치를 사용할 때의 좌표, 장소를 검색할 때
+      입력한 검색어.</li>
+    </ul>
+    <p><strong>안드로이드:</strong> 구름 정보와 지명을 조회하지 않으며, 위치를 외부 서비스로 보내지
+    않습니다. 1.3.3 버전부터는 대략적인 위치만 사용합니다.</p>
     <div class="card">
-      <p>위치 권한은 선택 사항입니다. 허용하지 않아도 위치를 직접 선택해 하늘을 살펴볼 수
-      있습니다. 권한은 기기 설정에서 언제든지 변경하거나 철회할 수 있습니다.</p>
+      <p>위치 권한은 선택 사항입니다. 허용하지 않아도 위치를 직접 고를 수 있습니다. 아이폰에서는
+      직접 고른 위치의 좌표도 구름 정보를 받기 위해 전송됩니다. 권한은 기기 설정에서 언제든지
+      변경하거나 철회할 수 있습니다.</p>
     </div>
 
     <h2>4. 카메라 · 모션(AR 하늘 보기)</h2>
@@ -166,25 +196,28 @@
       카메라 접근 권한은 기기 설정에서 언제든지 허용하거나 철회할 수 있습니다.</p>
     </div>
 
-    <h2>5. 개인정보를 불러오지 않음</h2>
-    <p>앱의 천문 계산은 이용자 기기에서 오프라인으로 실행됩니다. Lookup은 어떤 개인정보도
-    가져오거나 보내지 않으며, 이용자에 관한 정보를 수신하는 백엔드를 운영하지 않습니다.</p>
+    <h2>5. 알림 · 의견 보내기</h2>
+    <p>관측 알림을 켜면 알림은 이용자 기기에서 예약됩니다. 운영자가 서버에서 보내는 알림이
+    아닙니다. 앱이나 기기 설정에서 끌 수 있습니다.</p>
+    <p>안드로이드 앱의 ‘의견 보내기’를 누르면 브라우저에서 Google 설문이 열립니다. 운영자는
+    이용자가 직접 제출한 내용만 받습니다.</p>
 
     <h2>6. 추적 · 광고</h2>
     <p>Lookup은 이용자를 추적하지 <strong>않으며</strong>, 제3자 분석·광고 SDK를 <strong>포함하지
     않습니다.</strong></p>
 
-    <h2>7. 결제(구독)</h2>
-    <p>선택형 구독은 Apple App Store(StoreKit)를 통해 처리됩니다. 결제 정보는 Apple이
-    처리하며, 운영자는 카드 등 결제수단 정보를 수집·보관하지 않습니다.</p>
+    <h2>7. 결제(Lookup+)</h2>
+    <p>Lookup+ 결제는 앱을 내려받은 스토어인 Apple(App Store) 또는 Google(Google Play)이
+    처리합니다. 결제 정보는 스토어가 관리하며, 운영자는 카드 정보를 받거나 보관하지 않습니다.</p>
 
     <h2>8. 아동</h2>
     <p>본 앱은 만 4세 이상 누구나 사용할 수 있으며, 아동의 개인정보를 의도적으로 수집하지
     않습니다.</p>
 
     <h2>9. 데이터 보관 및 삭제</h2>
-    <p>앱은 어떤 서버에도 이용자 데이터를 수집하지 않으므로 운영자가 보관하거나 삭제할 것이
-    없습니다. 기기에 저장된 설정은 앱을 삭제하면 제거됩니다.</p>
+    <p>설정, 저장한 관측지, 관측일지는 이용자 기기에 저장되며 앱을 삭제하면 제거됩니다. 기기의
+    백업 기능을 쓰는 경우 백업에 사본이 포함될 수 있습니다. 운영자는 사본을 보관하지 않습니다.
+    Open-Meteo와 Apple로 보낸 정보는 각 회사의 방침에 따라 처리됩니다.</p>
 
     <h2>10. 방침 변경</h2>
     <p>본 방침이 변경될 경우 해당 URL에 업데이트된 내용을 게시하고 상단의 시행일을
@@ -201,7 +234,7 @@
   <footer>
     <p><a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a> ·
     <a href="../index.html">All apps</a></p>
-    <p>Lookup · Privacy Policy · Effective July 18, 2026</p>
+    <p>Lookup · Privacy Policy · Effective December 20, 2026</p>
   </footer>
 </div>
 
