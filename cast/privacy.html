@@ -49,7 +49,7 @@
   <!-- ENGLISH -->
   <div id="en">
     <p class="badge">✅ No Account · No Tracking</p>
-    <p><strong>Effective Date:</strong> July 17, 2026<br>
+    <p><strong>Effective Date:</strong> December 25, 2026<br>
     <strong>App:</strong> Cast — 낚시 패턴 파인더 (Fishing Pattern Finder)<br>
     <strong>Developer:</strong> Cabotine</p>
 
@@ -68,7 +68,8 @@
 
     <h2>3. Data Stored on Your Device</h2>
     <p>Your catch logs, fishing spots, and the environmental snapshot saved with each catch
-    (tide, moon phase, pressure, time of day) are stored <strong>only on your device</strong> using
+    (tide, moon phase, time of day, and — for catches saved on iPhone version 1.4.1 and earlier or on
+    Android — pressure and temperature) are stored <strong>only on your device</strong> using
     Apple's on-device storage (SwiftData and UserDefaults). The developer has no access to
     them and they are not uploaded to any server run by the developer.</p>
 
@@ -84,11 +85,17 @@
 
     <h2>5. Weather Data (Third Party)</h2>
     <p>To show weather, pressure, and forecasts for a spot, the app sends that
-    <strong>spot's coordinates</strong> to the Open-Meteo weather service
-    (<a class="link" href="https://open-meteo.com">open-meteo.com</a>) and receives the forecast back.
-    These are plain read-only requests: <strong>no account, no login, and no user identifier</strong>
-    is sent, and the developer does not receive or log them. Open-Meteo handles those requests
-    under its own privacy policy.</p>
+    <strong>spot's coordinates</strong> to a weather service and receives the forecast back.</p>
+    <ul>
+      <li><strong>iPhone version 1.4.2 and later:</strong> Apple Weather (WeatherKit). When you look
+      back at a past catch, the app also sends the time of that catch.</li>
+      <li><strong>iPhone version 1.4.1 and earlier, and Android:</strong> Open-Meteo
+      (<a class="link" href="https://open-meteo.com">open-meteo.com</a>).</li>
+    </ul>
+    <p>Cast does not attach <strong>an account, login, or user identifier</strong> to these requests,
+    and the developer does not receive or log them. Each provider handles requests under its own
+    privacy policy. From iPhone version 1.4.2, pressure and temperature are not saved with new
+    catches; they are looked up again when you view them.</p>
 
     <h2>6. Tracking &amp; Advertising</h2>
     <p>Cast does <strong>not</strong> track you and contains <strong>no</strong> third-party analytics or
@@ -122,7 +129,7 @@
   <!-- KOREAN -->
   <div id="ko">
     <p class="badge">✅ 계정 없음 · 추적 없음</p>
-    <p><strong>시행일:</strong> 2026년 7월 17일<br>
+    <p><strong>시행일:</strong> 2026년 12월 25일<br>
     <strong>앱:</strong> Cast · 낚시 패턴 파인더<br>
     <strong>개발자:</strong> 카보틴</p>
 
@@ -140,7 +147,8 @@
     </ul>
 
     <h2>3. 기기 내 저장 데이터</h2>
-    <p>조과 기록, 낚시 포인트, 그리고 조과와 함께 저장되는 환경 정보(물때·월령·기압·시간대)는
+    <p>조과 기록, 낚시 포인트, 그리고 조과와 함께 저장되는 환경 정보(물때·월령·시간대, 그리고 아이폰
+    1.4.1 이하나 안드로이드에서 저장한 조과의 기압·기온)는
     Apple의 기기 내 저장소(SwiftData, UserDefaults)를 사용해 <strong>이용자 기기에만</strong>
     저장됩니다. 운영자는 이 데이터에 접근할 수 없으며, 운영자가 운영하는 어떤 서버로도
     전송되지 않습니다.</p>
@@ -155,11 +163,17 @@
     </div>
 
     <h2>5. 날씨 데이터(제3자)</h2>
-    <p>포인트의 날씨·기압·예보를 표시하기 위해 앱은 해당 <strong>포인트의 좌표</strong>를 Open-Meteo
-    날씨 서비스(<a class="link" href="https://open-meteo.com">open-meteo.com</a>)로 전송하고 예보를
-    받아옵니다. 이는 단순 읽기 요청으로 <strong>계정·로그인·이용자 식별자를 전송하지
-    않으며</strong>, 운영자는 해당 요청을 수신하거나 기록하지 않습니다. 해당 요청은 Open-Meteo의
-    개인정보 처리방침에 따라 처리됩니다.</p>
+    <p>포인트의 날씨·기압·예보를 표시하기 위해 앱은 해당 <strong>포인트의 좌표</strong>를 날씨
+    서비스로 보내고 예보를 받아옵니다.</p>
+    <ul>
+      <li><strong>아이폰 1.4.2 버전부터:</strong> Apple 날씨(WeatherKit)를 사용하며, 지난 조과를 볼 때는
+      그 조과의 시각도 함께 보냅니다.</li>
+      <li><strong>아이폰 1.4.1 이하와 안드로이드:</strong> Open-Meteo
+      (<a class="link" href="https://open-meteo.com">open-meteo.com</a>)를 사용합니다.</li>
+    </ul>
+    <p>Cast는 이 요청에 <strong>계정·로그인·이용자 식별자를 붙이지 않으며</strong>, 운영자는 요청을
+    수신하거나 기록하지 않습니다. 각 제공처는 자체 개인정보 처리방침에 따라 요청을 처리합니다.
+    아이폰 1.4.2 버전부터 새 조과에는 기압·기온을 저장하지 않고 볼 때 다시 조회합니다.</p>
 
     <h2>6. 추적 · 광고</h2>
     <p>Cast는 이용자를 추적하지 <strong>않으며</strong>, 제3자 분석·광고 SDK를 <strong>포함하지
@@ -192,7 +206,7 @@
   <footer>
     <p><a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a> ·
     <a href="../index.html">All apps</a></p>
-    <p>Cast · Privacy Policy · Effective July 17, 2026</p>
+    <p>Cast · Privacy Policy · Effective December 25, 2026</p>
   </footer>
 </div>
 
