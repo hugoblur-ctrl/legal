@@ -69,9 +69,11 @@
     <h2>3. Data Stored on Your Device</h2>
     <p>Your catch logs, fishing spots, and the environmental snapshot saved with each catch
     (tide, moon phase, time of day, and — for catches saved on iPhone version 1.4.1 and earlier or on
-    Android — pressure and temperature) are stored <strong>only on your device</strong> using
-    Apple's on-device storage (SwiftData and UserDefaults). The developer has no access to
-    them and they are not uploaded to any server run by the developer.</p>
+    Android — pressure and temperature) are stored <strong>only in the app's storage on your device</strong>.
+    From Android version 1.4.1, recent weather data is also cached on your device together with the
+    spot's coordinates. The developer has no access to this data, and it is not uploaded to any server
+    run by the developer. On Android, if device backup is turned on, this app data may be included in
+    your device backup under your Google account, as with other apps.</p>
 
     <h2>4. Location</h2>
     <p>With your permission, Cast uses your location <strong>while you are using the app</strong> to
@@ -89,7 +91,12 @@
     <ul>
       <li><strong>iPhone version 1.4.2 and later:</strong> Apple Weather (WeatherKit). When you look
       back at a past catch, the app also sends the time of that catch.</li>
-      <li><strong>iPhone version 1.4.1 and earlier, and Android:</strong> Open-Meteo
+      <li><strong>Android version 1.4.1 and later:</strong> the Norwegian Meteorological Institute
+      (MET Norway, <a class="link" href="https://api.met.no">api.met.no</a>). Coordinates are rounded
+      to two decimal places (about 1 km) before they are sent. Because the app connects to MET Norway
+      directly, your IP address and those coordinates are stored in access logs on its servers in
+      Oslo, Norway. No requests are made while you are not using the app.</li>
+      <li><strong>iPhone version 1.4.1 and earlier, and Android version 1.4.0 and earlier:</strong> Open-Meteo
       (<a class="link" href="https://open-meteo.com">open-meteo.com</a>).</li>
     </ul>
     <p>Cast does not attach <strong>an account, login, or user identifier</strong> to these requests,
@@ -99,11 +106,12 @@
 
     <h2>6. Tracking &amp; Advertising</h2>
     <p>Cast does <strong>not</strong> track you and contains <strong>no</strong> third-party analytics or
-    advertising SDKs. No third party receives your catch logs or your spots.</p>
+    advertising SDKs. Apart from the coordinates needed for the weather lookups in section 5,
+    no third party receives your catch logs or your spots.</p>
 
     <h2>7. Purchases (Subscription)</h2>
-    <p>The optional subscription (Cast+) is processed by Apple through the App Store
-    (StoreKit). Apple handles all payment details; the developer does not collect or store
+    <p>The optional subscription (Cast+) is processed by Apple through the App Store on iPhone
+    and by Google Play on Android. Apple or Google handles all payment details; the developer does not collect or store
     your card or payment information.</p>
 
     <h2>8. Children's Privacy</h2>
@@ -149,9 +157,11 @@
     <h2>3. 기기 내 저장 데이터</h2>
     <p>조과 기록, 낚시 포인트, 그리고 조과와 함께 저장되는 환경 정보(물때·월령·시간대, 그리고 아이폰
     1.4.1 이하나 안드로이드에서 저장한 조과의 기압·기온)는
-    Apple의 기기 내 저장소(SwiftData, UserDefaults)를 사용해 <strong>이용자 기기에만</strong>
-    저장됩니다. 운영자는 이 데이터에 접근할 수 없으며, 운영자가 운영하는 어떤 서버로도
-    전송되지 않습니다.</p>
+    <strong>기기 안의 앱 저장소에만</strong>
+    저장됩니다. 안드로이드 1.4.1 버전부터는 최근 날씨 자료도 해당 포인트의 좌표와 함께 기기에 임시로
+    저장합니다. 운영자는 이 데이터에 접근할 수 없으며, 운영자가 운영하는 어떤 서버로도
+    전송되지 않습니다. 안드로이드에서 기기 백업을 켜 두었다면, 다른 앱과 마찬가지로 이 앱의 데이터가
+    Google 계정의 기기 백업에 포함될 수 있습니다.</p>
 
     <h2>4. 위치정보</h2>
     <p>Cast는 이용자가 허용한 경우 <strong>앱을 사용하는 동안</strong>에만 위치를 사용하여, 현재
@@ -168,7 +178,11 @@
     <ul>
       <li><strong>아이폰 1.4.2 버전부터:</strong> Apple 날씨(WeatherKit)를 사용하며, 지난 조과를 볼 때는
       그 조과의 시각도 함께 보냅니다.</li>
-      <li><strong>아이폰 1.4.1 이하와 안드로이드:</strong> Open-Meteo
+      <li><strong>안드로이드 1.4.1 버전부터:</strong> 노르웨이 기상청(MET Norway,
+      <a class="link" href="https://api.met.no">api.met.no</a>)을 사용합니다. 좌표는 소수점 둘째 자리(약 1km)로
+      줄여 보냅니다. 앱이 MET Norway 서버에 직접 연결하므로 이용자의 IP 주소와 이 좌표가 노르웨이 오슬로에 있는
+      서버의 접속 기록에 저장됩니다. 앱을 사용하지 않을 때는 요청하지 않습니다.</li>
+      <li><strong>아이폰 1.4.1 이하와 안드로이드 1.4.0 이하:</strong> Open-Meteo
       (<a class="link" href="https://open-meteo.com">open-meteo.com</a>)를 사용합니다.</li>
     </ul>
     <p>Cast는 이 요청에 <strong>계정·로그인·이용자 식별자를 붙이지 않으며</strong>, 운영자는 요청을
@@ -177,11 +191,11 @@
 
     <h2>6. 추적 · 광고</h2>
     <p>Cast는 이용자를 추적하지 <strong>않으며</strong>, 제3자 분석·광고 SDK를 <strong>포함하지
-    않습니다.</strong> 제3자에게 조과 기록이나 포인트를 제공하지 않습니다.</p>
+    않습니다.</strong> 5번의 날씨 조회에 필요한 좌표를 제외하고, 조과 기록이나 포인트를 제3자에게 제공하지 않습니다.</p>
 
     <h2>7. 결제(구독)</h2>
-    <p>선택형 구독(Cast+)은 Apple App Store(StoreKit)를 통해 처리됩니다. 결제 정보는 Apple이
-    처리하며, 운영자는 카드 등 결제수단 정보를 수집·보관하지 않습니다.</p>
+    <p>선택형 구독(Cast+)은 아이폰에서는 Apple App Store, 안드로이드에서는 Google Play를 통해 처리됩니다.
+    결제 정보는 Apple 또는 Google이 처리하며, 운영자는 카드 등 결제수단 정보를 수집·보관하지 않습니다.</p>
 
     <h2>8. 아동</h2>
     <p>본 앱은 만 4세 이상 누구나 사용할 수 있으며, 아동의 개인정보를 의도적으로 수집하지
